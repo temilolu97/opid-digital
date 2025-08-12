@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { products, categories, getProductsByCategory } from '../data/products';
+import { products, categories } from '../data/products';
 import { useCart } from '../context/CartContext';
 
 const Products = () => {

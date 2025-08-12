@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { products, getProductsByCategory } from '../data/products';
+import { products } from '../data/products';
 
 const Home = () => {
   const featuredProducts = products.slice(0, 6);
